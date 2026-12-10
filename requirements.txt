@@ -1,0 +1,12 @@
+requests
+beautifulsoup4
+python-dotenv
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+kiwipiepy
+wordcloud
+jupyter
